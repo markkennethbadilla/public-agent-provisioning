@@ -27,7 +27,7 @@
     "eslint-plugin-sonarjs": "4.2.3",
     "globals": "17.14.0",
     "jscpd": "5.4.3",
-    "knip": "6.49.0",
+    "knip": "6.52.0",
     "rulesync": "16.14.0",
     "turbo": "2.11.13"
   },
