@@ -28,7 +28,7 @@
     "globals": "17.14.0",
     "jscpd": "5.4.3",
     "knip": "6.49.0",
-    "rulesync": "16.14.0",
+    "rulesync": "16.39.1",
     "turbo": "2.11.13"
   },
   "overrides": {
